@@ -1,0 +1,77 @@
+Build a full-stack commission-free real estate marketplace web application for the Greater Toronto Area (GTA) that connects buyers and sellers (and landlords/tenants) directly — no brokerage services.
+
+Core Rules:
+
+Use only free and open-source APIs.
+
+Do not use paid services like OpenAI, Google Maps API, or premium databases.
+
+The platform must work entirely in Replit using Node.js, Express, MongoDB (Atlas free tier), and React with Tailwind CSS.
+
+Include a clear legal disclaimer: "This platform is not a real estate brokerage. All transactions are between users. The platform holds no liability for any agreements or disputes."
+
+Main Features:
+
+Authentication:
+
+Sign up / Login with email + password (JWT auth).
+
+Property Listings:
+
+Add/edit/delete property listings with fields: title, description, address or postal code, images, property type, bedrooms, bathrooms, square footage, price, and contact info.
+
+Rentals have rent amount, lease term, and utilities included fields.
+
+AI Price & Rent Analysis Tool (Free):
+
+Use Canadian Real Estate Open Data sources like the CREA Datasets, GTA housing CSV datasets, or free Kaggle datasets.
+
+Implement a basic statistical model (e.g., median price per postal code) to estimate fair market value.
+
+Show price trend charts using Chart.js.
+
+Search & Filter:
+
+Search listings by postal code, price range, bedrooms, bathrooms, property type.
+
+Messaging System:
+
+Direct buyer-seller chat using Socket.IO (free, self-hosted).
+
+Savings Calculator:
+
+Show estimated savings (e.g., $800,000 x 2.5% x 2 = $40,000 saved).
+
+Admin Panel:
+
+Admin login to approve or remove listings.
+
+Technical Requirements:
+
+Frontend: React + Tailwind CSS (mobile-first).
+
+Backend: Node.js + Express.
+
+Database: MongoDB Atlas (free tier).
+
+Image Uploads: Use free service like Cloudinary free tier or local file storage.
+
+Hosting: Fully runnable inside Replit.
+
+Extra Details:
+
+Include seed data so the marketplace has example properties on first run.
+
+Use OpenStreetMap (Leaflet.js) for displaying map locations instead of paid Google Maps API.
+
+AI/statistical price estimation must run locally using the dataset — no paid AI APIs.
+
+Deliverables:
+
+Fully runnable project in Replit with clear README.
+
+/backend folder for API, /frontend for React app.
+
+MongoDB connection setup via .env file.
+
+Instructions for importing dataset for price analysis.
